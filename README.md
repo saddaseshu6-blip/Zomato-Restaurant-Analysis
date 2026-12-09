@@ -45,3 +45,5 @@ SQL (MySQL), Excel, Power BI, Tableau
 - Excel workbook: pivot tables and dashboard
 - Power BI (.pbix) file: 2-page dashboard
 - Tableau (.twbx) file: dashboard
+- Power BI (.pbix) file: 2-page dashboard
+- Tableau (.twbx) file: dashboard
